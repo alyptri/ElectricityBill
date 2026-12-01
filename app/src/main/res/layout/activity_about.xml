@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingStart="16dp"
+        android:paddingTop="24dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="48dp">
+
+        <ImageView
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:contentDescription="Student photo"
+            android:scaleType="centerCrop"
+            android:src="@drawable/my_photo" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:text="Alya Putri Binti Ahmad Zahar"
+            android:textColor="@color/primary_dark"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:text="Student ID: 2024246244\nClass: CDCS2405B\nCourse: ICT602 – Mobile Technology and Development"
+            android:textColor="@color/text_dark"
+            android:textSize="15sp" />
+
+        <!-- App description -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="About this app"
+            android:textColor="@color/primary"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Electricity Bill Estimator calculates your monthly electricity bill using block tariff rates, applies a rebate, and automatically stores each result in an offline database so you can view, edit or delete it later."
+            android:textColor="@color/text_dark" />
+
+        <!-- Instructions -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="How to use"
+            android:textColor="@color/primary"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:lineSpacingExtra="4dp"
+            android:text="1. On the main page, choose the month from the dropdown.\n2. Enter the number of electricity units used (1 – 1000 kWh).\n3. Tap one of the radio buttons to choose the rebate (0% – 5%).\n4. Tap CALCULATE. The total charges and final cost appear on the same page and are saved to History automatically.\n5. Tap VIEW HISTORY to see all saved bills by month and final cost.\n6. Tap any record to view its full details.\n7. On the details page, change the values and tap UPDATE, or tap DELETE to remove the record.\n8. Tap CLEAR on the main page to reset the form.\n9. Tap ABOUT in the top bar to see this page."
+            android:textColor="@color/text_dark" />
+
+        <!-- Rates -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Tariff rates"
+            android:textColor="@color/primary"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:lineSpacingExtra="4dp"
+            android:text="1 – 200 kWh: 21.8 sen/kWh\n201 – 300 kWh: 33.4 sen/kWh\n301 – 600 kWh: 51.6 sen/kWh\n601 – 1000 kWh: 54.6 sen/kWh\n\nFinal cost = Total charges − (Total charges × Rebate %)"
+            android:textColor="@color/text_dark" />
+
+        <!-- Website -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="App website (GitHub)"
+            android:textColor="@color/primary"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvGithub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:minHeight="48dp"
+            android:textColor="@color/primary"
+            android:textSize="15sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center"
+            android:text="© 2026 Alya Putri Binti Ahmad Zahar. All rights reserved."
+            android:textColor="@color/text_grey"
+            android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>

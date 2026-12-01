@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_background"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/notice_background"
+        android:padding="12dp"
+        android:text="Tap any record to view the full details, edit or delete it."
+        android:textColor="@color/text_dark" />
+
+    <ListView
+        android:id="@+id/listBills"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:id="@+id/tvEmpty"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="No saved bills yet.\nGo back and tap CALCULATE. Each result is saved here automatically."
+        android:textColor="@color/text_grey"
+        android:visibility="gone" />
+</LinearLayout>
